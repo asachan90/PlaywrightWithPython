@@ -1,0 +1,6 @@
+README.md
+setup.py
+src/Automation.egg-info/PKG-INFO
+src/Automation.egg-info/SOURCES.txt
+src/Automation.egg-info/dependency_links.txt
+src/Automation.egg-info/top_level.txt

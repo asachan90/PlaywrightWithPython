@@ -1,0 +1,3 @@
+>>> Log Hook: Test Starting
+Clicked on Hamburger Icon
+>>> Log Hook: Test Finished
